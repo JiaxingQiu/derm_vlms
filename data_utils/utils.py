@@ -20,7 +20,7 @@ class MIDASDataset(Dataset):
     def __getitem__(self, idx):
         row = self.df.iloc[idx]
 
-        img_path = self.data_dir / row['id_actual_filename']
+        img_path = self.data_dir / "images" / "midas" / row['id_actual_filename']
         img = PILImage.open(img_path)#.convert('RGB')
         return {
             'image': img,
@@ -580,7 +580,7 @@ def image_tabular_mapping(df, data_dir):
         # Try different extensions
         actual_file = None
         for ext in ['.jpg', '.jpeg', '.JPG', '.JPEG', '.png', '.PNG']:
-            test_path = data_dir / (base_name + ext)
+            test_path = data_dir / "images" / "midas" / (base_name + ext)
             if test_path.exists():
                 actual_file = test_path.name
                 break

@@ -58,3 +58,4 @@ jobs/
 # migrations/
 *_repro
 *_backup
+*.tar.zst

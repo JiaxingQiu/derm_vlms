@@ -145,3 +145,16 @@ curl -I http://127.0.0.1:8000
 
 `status` should say `active (running)`. `curl` should return HTTP 200 or 302.
 
+
+
+# 5. Artifacts needed for downstream VLM editing repo
+
+Two folders, each in its own archive:
+  
+```bash
+tar -C /scratch/jq2uw/derm_vlms -cf - results \
+  | zstd -3 -T0 -o /scratch/jq2uw/derm_vlms/results.tar.zst
+
+tar -C /scratch/jq2uw/derm_vlms -cf - data_share \
+  | zstd -3 -T0 -o /scratch/jq2uw/derm_vlms/data_share.tar.zst
+```

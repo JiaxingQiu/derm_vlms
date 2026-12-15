@@ -12,8 +12,8 @@ from pathlib import Path
 import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-PARQUET_PATH = PROJECT_ROOT / "data_share" / "midas_share.parquet"
-OUTPUT_PATH = PROJECT_ROOT / "data_share" / "case_mapping.parquet"
+PARQUET_PATH = PROJECT_ROOT / "data_share_repro" / "midas_share.parquet"
+OUTPUT_PATH = PROJECT_ROOT / "data_share_repro" / "case_mapping.parquet"
 
 IMAGE_MODES = ["photo", "dscope", "combined", "virtual"]
 

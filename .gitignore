@@ -57,3 +57,4 @@ revlm_dc/db.sqlite3
 jobs/
 # migrations/
 *_repro
+*_backup
